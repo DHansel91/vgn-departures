@@ -1,6 +1,8 @@
 # VGN Departures (Bayern) – Home Assistant Integration
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
+[![GitHub release](https://img.shields.io/github/v/release/DHansel91/vgn-departures)](https://github.com/DHansel91/vgn-departures/releases)
+[![Validate](https://img.shields.io/github/actions/workflow/status/DHansel91/vgn-departures/validate.yml?branch=main&label=validate)](https://github.com/DHansel91/vgn-departures/actions/workflows/validate.yml)
 
 Eine Home Assistant HACS-Integration, die ÖPNV-Abfahrtszeiten über die
 **DEFAS-BEG-API** (EFA) abruft. Trotz des Namens „VGN" funktioniert sie
