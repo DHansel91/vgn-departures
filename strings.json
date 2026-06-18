@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up VGN departures",
+        "description": "Enter the coordinates of your location. The nearest stops in Bavaria (VGN, RVV, MVV, ...) are loaded automatically.",
+        "data": {
+          "name": "Integration name",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "max_stops": "Max. number of stops",
+          "max_departures": "Max. departures per stop",
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to DEFAS – check your internet connection",
+      "no_stops_found": "No stops found nearby",
+      "unknown": "Unknown error"
+    },
+    "abort": {
+      "already_configured": "Integration already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "VGN options",
+        "data": {
+          "max_stops": "Max. number of stops",
+          "max_departures": "Max. departures per stop",
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    }
+  }
+}
