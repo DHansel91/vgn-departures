@@ -1,7 +1,6 @@
 {
   "domain": "vgn_departures",
   "name": "VGN Departures (Bayern)",
-  "version": "1.2.0",
   "codeowners": ["@DHansel91"],
   "config_flow": true,
   "dependencies": [],
@@ -9,5 +8,6 @@
   "integration_type": "service",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/DHansel91/vgn-departures/issues",
-  "requirements": []
+  "requirements": [],
+  "version": "1.2.0"
 }
